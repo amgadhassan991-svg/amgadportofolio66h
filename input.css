@@ -1,14 +1,28 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Unified design system - plain CSS, no build step */
+:root {
+  --navy: #06121f;
+  --petrol: #0a2e3d;
+  --petrol-light: #14606e;
+  --ice: #cfe9f4;
+  --ice-dim: #8fc6dc;
+  --pearl: #eef4f8;
+}
 
-/* Custom styles */
 body {
-  font-family: 'Cairo', sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--navy);
+  color: var(--pearl);
   -webkit-font-smoothing: antialiased;
 }
 
+::selection {
+  background: var(--petrol-light);
+  color: var(--pearl);
+}
+
 .glass {
+  background: rgba(10, 46, 61, 0.55);
+  border: 1px solid rgba(143, 198, 220, 0.18);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
@@ -22,26 +36,26 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, 0.15) 50%, transparent 60%);
+  background: linear-gradient(110deg, transparent 40%, rgba(207, 233, 244, 0.15) 50%, transparent 60%);
   transform: translateX(-100%);
   animation: shine 6s infinite;
+  pointer-events: none;
 }
 
 @keyframes shine {
-  0% {
-    transform: translateX(-100%);
-  }
-  100% {
-    transform: translateX(200%);
-  }
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shine::after { animation: none; }
 }
 
 @media print {
-  .no-print {
-    display: none !important;
-  }
+  .no-print { display: none !important; }
   body {
     background: white !important;
+    color: black !important;
   }
   .shadow-2xl,
   .shadow-xl,
