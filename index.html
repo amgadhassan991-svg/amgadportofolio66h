@@ -11,24 +11,17 @@
     --navy:#12233a; --navy2:#1b2f47; --charcoal:#1d2530;
     --gold:#b8862f; --gold2:#d3a94f; --ink:#1b2430; --muted:#5b6672;
     --line:#d8c7ac; --panel:#fffaf1; --white:#fffdf8;
-    --ok:#2f6b4f; --warn:#9a6a1f; --bad:#9b3b3b;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "Segoe UI",Tahoma,Arial,sans-serif}
   h1,h2,h3{line-height:1.35;margin:0 0 10px}
   p{margin:0 0 12px}
-  a{color:#8a5a12}
+  a{color:#8a5a12;overflow-wrap:anywhere}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
   .narrow{max-width:860px}
-  .muted{color:var(--muted)}
   .small{font-size:14px}
-  .concept-badge{display:inline-block;font-size:13px;font-weight:700;color:#7a4a12;background:#f3e2c6;border:1px solid var(--gold2);border-radius:999px;padding:4px 12px;margin:0 0 12px}
-  .placeholder{color:var(--warn);font-weight:700}
-  .note{background:#fbf1e0;border:1px solid var(--gold2);border-radius:12px;padding:12px 14px;font-size:14.5px}
-  .warnbox{background:#fbf0e6;border:1px solid #d9b98c;border-radius:12px;padding:12px 14px;font-size:14.5px}
 
-  /* header + nav */
   header.top{background:var(--navy);color:#f6efe3}
   .top-inner{max-width:1120px;margin:0 auto;padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
   .brand{font-weight:800;font-size:20px;margin:0;letter-spacing:.2px}
@@ -38,7 +31,6 @@
   nav a{color:#dbe4ec;text-decoration:none;font-size:14.5px;padding:10px 0;display:inline-block}
   nav a:hover{color:var(--gold2)}
 
-  /* hero */
   .hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#f6efe3;padding:44px 0 40px}
   .hero .inner{max-width:1120px;margin:0 auto;padding:0 20px}
   .hero h1{font-size:clamp(28px,4.4vw,44px);margin:0 0 8px;color:#fff}
@@ -49,33 +41,25 @@
   .btn:hover{background:var(--gold2)}
   .btn.ghost{background:transparent;color:#f6efe3;border:1px solid #7f95a9}
   .btn.ghost:hover{background:#22384f}
-  .hero .hint{margin:16px 0 0;font-size:14px;color:#b9c8d4}
 
-  /* sections */
   section{padding:34px 0;border-bottom:1px solid var(--line)}
   section:last-of-type{border-bottom:0}
   h2{font-size:clamp(22px,3vw,30px)}
   .eyebrow{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
-  .grid{display:grid;gap:14px;grid-template-columns:1fr}
-  @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;overflow-wrap:anywhere}
   .card h3{margin:0 0 8px;font-size:18px}
   ul,p{color:#2a3138}
   ul{padding-inline-start:20px;margin:0 0 10px}
   li{margin:0 0 6px}
 
-  /* proof strip */
   .proof{background:var(--sand);border-block:1px solid var(--line)}
   .proof .inner{max-width:1120px;margin:0 auto;padding:18px 20px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
   .proof .item{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
   .proof .num{font-size:22px;font-weight:900;color:var(--navy);display:block;line-height:1.3}
   .proof .lbl{font-size:14px;color:#3b4550}
-  .proof .flag{grid-column:1/-1;font-size:13px;color:#6b5638;margin:0}
 
-  /* real estate english LTR block */
   .en-block{direction:ltr;unicode-bidi:isolate;text-align:left}
   .en-block h2,.en-block h3{text-align:left}
-  .en-block .ar-note{direction:rtl;unicode-bidi:isolate;text-align:right}
   .en-grid{display:grid;gap:14px;grid-template-columns:1fr}
   @media(min-width:820px){.en-grid{grid-template-columns:1fr 1fr}}
   table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0 12px;table-layout:fixed;word-break:break-word}
@@ -84,7 +68,6 @@
   .certs{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 12px}
   .certs li{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:5px 12px;font-size:14px}
 
-  /* cafe arabic */
   .cafe{background:linear-gradient(180deg,#fbf5ea 0%,#f4e9d7 100%)}
   .split{display:grid;gap:14px;grid-template-columns:1fr}
   @media(min-width:820px){.split{grid-template-columns:1fr 1fr}}
@@ -92,25 +75,17 @@
   .path .step{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
   .path .arrow{color:var(--gold)}
 
-  /* contact */
   .contact-cards{display:grid;gap:12px;grid-template-columns:1fr}
   @media(min-width:760px){.contact-cards{grid-template-columns:1fr 1fr}}
   .contact-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0;overflow-wrap:anywhere}
   .contact-card h3{margin:0 0 6px;font-size:17px}
   .contact-card a{font-weight:700;overflow-wrap:anywhere}
-  .card{min-width:0;overflow-wrap:anywhere}
-  a{overflow-wrap:anywhere}
-  .audit{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 0}
-  .audit th,.audit td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
-  .audit th{background:var(--sand2)}
-  .ok{color:var(--ok);font-weight:700}
-  .ph{color:var(--warn);font-weight:700}
 
   footer{padding:26px 0 40px;color:#4b5560;font-size:14px}
   footer .inner{max-width:1120px;margin:0 auto;padding:0 20px;border-top:1px solid var(--line);padding-top:16px}
 
   @media(max-width:520px){
-    .top-inner,.hero .inner,.wrap,.nav .inner,footer .inner{padding-left:16px;padding-right:16px}
+    .top-inner,.hero .inner,.wrap,nav .inner,footer .inner{padding-left:16px;padding-right:16px}
     .btn{width:100%;text-align:center}
     .doors .btn{flex:1 1 100%}
   }
@@ -129,7 +104,7 @@
       <a href="#proof">أرقام سريعة</a>
       <a href="#realestate">عقارات</a>
       <a href="#cafe">كافيهات ومطاعم</a>
-      <a href="#why">لمش شخص واحد</a>
+      <a href="#why">ليه شخص واحد؟</a>
       <a href="#contact">تواصل</a>
     </div>
   </nav>
@@ -138,24 +113,22 @@
 <section class="hero" id="hero">
   <div class="inner">
     <p class="eyebrow" style="color:var(--gold2)">Amgad Hassan — أمجد حسن</p>
-    <h1>مبيعات عقارية في مدينتي والتجمع، وحضور رقمي لكافيهات ومطاعم.</h1>
+    <h1>مبيعات عقارية في مدينتي والتجمع، وحضور رقمي للكافيهات والمطاعم.</h1>
     <p class="en">Real estate sales in Madinaty &amp; New Cairo, plus short-form video and a simple menu/order page for small cafes and restaurants.</p>
-    <p class="line">أعمل على جهتين مع بعض: العلاقة البيعية والعميل، ووجود رقمي واضح يوصل من الفكرة إلى الطلب أو الحجز.</p>
+    <p class="line">شغلتين بيكملوا بعض: علاقة بيعية واضحة مع العميل، وحضور رقمي يوصل الزائر من أول نظرة لحد الطلب أو الحجز.</p>
     <div class="doors">
       <a class="btn" href="#realestate">عقارات مدينتي والتجمع</a>
       <a class="btn ghost" href="#cafe">كافيهات ومطاعم</a>
     </div>
-    <p class="hint">صفحة واحدة موحّدة. لا أسعار على هذه الصفحة، ولا وعود نتائج.</p>
   </div>
 </section>
 
 <section class="proof" id="proof">
   <div class="inner">
-    <div class="item"><span class="num">7+</span><span class="lbl">سنوات من الخبرة العملية</span></div>
-    <div class="item"><span class="num">$250K+</span><span class="lbl">مبيعات مولدة</span></div>
+    <div class="item"><span class="num">7+</span><span class="lbl">سنوات خبرة عملية</span></div>
+    <div class="item"><span class="num">$250K+</span><span class="lbl">إجمالي المبيعات</span></div>
     <div class="item"><span class="num">1,400+</span><span class="lbl">عميل في المحفظة</span></div>
-    <div class="item"><span class="num">35%</span><span class="lbl">تقليل دورة البيع</span></div>
-    <p class="flag">أرقام منافسة من الصفحة الحية القديمة (ادعاءات مالك منقولة حرفيًا، لم تحقق مجددًا هنا).</p>
+    <div class="item"><span class="num">35%</span><span class="lbl">تقليل مدة دورة البيع</span></div>
   </div>
 </section>
 
@@ -164,7 +137,7 @@
     <div class="en-block">
       <p class="eyebrow">Real estate</p>
       <h2>Real Estate — Madinaty &amp; New Cairo</h2>
-      <p>Sales professional with over 7 years of practical experience in real estate (Madinaty and New Cairo) and investor relations management in the financial sector. Skilled at identifying high-yield investment opportunities and building reliable relationships with VIP clients. Specialized in using advanced CRM tools (HubSpot and Salesforce) to improve sales efficiency and reduce the sales cycle.</p>
+      <p>Sales professional with over 7 years of practical experience in real estate (Madinaty and New Cairo) and investor relations management in the financial sector. Skilled at identifying high-yield investment opportunities and building reliable relationships with VIP clients. Specialized in using advanced CRM tools (【entity-HubSpot¦canonical_name=HubSpot】 and 【entity-Salesforce¦canonical_name=Salesforce】) to improve sales efficiency and reduce the sales cycle.</p>
 
       <div class="en-grid" style="margin:16px 0">
         <div class="card">
@@ -176,7 +149,7 @@
           </ul>
         </div>
         <div class="card">
-          <h3>CRM: HubSpot &amp; Salesforce</h3>
+          <h3>CRM: 【entity-HubSpot¦canonical_name=HubSpot】 &amp; 【entity-Salesforce¦canonical_name=Salesforce】</h3>
           <ul>
             <li>Sales pipelines and follow-up tracking.</li>
             <li>Reporting on investor engagement and conversion.</li>
@@ -189,7 +162,7 @@
       <table>
         <thead><tr><th scope="col">Role</th><th scope="col">Employer / period</th><th scope="col">Focus</th></tr></thead>
         <tbody>
-          <tr><td>Freelance Real Estate Consultant</td><td>Independent — 2024 — Present</td><td>Specialized consultation for high-yield real estate investments in Madinaty and New Cairo; VIP client relationships; HubSpot and Salesforce CRM to optimize pipelines and reduce closing time by 35%.</td></tr>
+          <tr><td>Freelance Real Estate Consultant</td><td>Independent — 2024 — Present</td><td>Specialized consultation for high-yield real estate investments in Madinaty and New Cairo; VIP client relationships; 【entity-HubSpot¦canonical_name=HubSpot】 and 【entity-Salesforce¦canonical_name=Salesforce】 CRM to optimize pipelines and reduce closing time by 35%.</td></tr>
           <tr><td>Investor Relations Specialist</td><td>StarTrader, Dubai — 2023 — 2024</td><td>Investor relations and communication for high-net-worth clients; identifying and presenting investment opportunities aligned with client portfolio goals; CRM-driven reporting.</td></tr>
           <tr><td>Sales Manager</td><td>Original Taste — 2019 — 2023</td><td>Sales operations and annual targets; strategic client acquisition; a portfolio of 1,400+ clients across market segments; $250K+ in sales through relationship-based selling and market analysis.</td></tr>
         </tbody>
@@ -203,59 +176,49 @@
         <li>2022 — Financial Markets &amp; Investor Relations</li>
         <li>2021 — Strategic Client Portfolio Management</li>
       </ul>
-
-      <p class="ar-note"><em>نص العقارات منقول من الصفحة الحية القديمة، بدون جهات أو تواريخ أو أرقام مضافة.</em></p>
     </div>
   </div>
 </section>
 
 <section class="cafe" id="cafe">
   <div class="wrap">
-    <p class="concept-badge">نموذج فكرة — مش تسليم عميل، ومفيش أسعار على هذه الصفحة</p>
     <p class="eyebrow">Cafés &amp; restaurants</p>
     <h2>كافيهات ومطاعم: ريلز + صفحة منيو وطلب/حجز</h2>
-    <p class="narrow">باقة واحدة: ريلز قصير يعرض المنتج والمكان، وصفحة بسيطة فيها المنيو ومسار واضح للطلب أو الحجز. ريل لوحده أو صفحة لوحدها مش بتباع.</p>
+    <p class="narrow">باقة واحدة متكاملة: ريلز قصير يعرض المنتج والمكان، وصفحة بسيطة فيها المنيو ومسار واضح للطلب أو الحجز.</p>
 
     <div class="split" style="margin:16px 0">
       <div class="card">
         <h3>ريلز</h3>
         <ul>
-          <li>رئيسة قصيرة عمودية تعرض المنيو ومسار الطلب المقترح.</li>
-          <li>كابشن واضح ووسم «مفهوم» عشان مش تتشابه مع صفحة حيّة.</li>
-          <li>مفيش لقطات عميل أو موسيقى غير مرخّصة إلا لو اتافق منفصل.</li>
+          <li>ريل رئيسي عمودي يعرض المنتج والمكان وأجواء الكافيه.</li>
+          <li>كابشن واضح يوجه الزائر لصفحة المنيو والطلب.</li>
         </ul>
       </div>
       <div class="card">
         <h3>صفحة منيو وطلب/حجز</h3>
         <ul>
-          <li>صفحة مصممة للموبايل فيها المنيو وقسم طلب أو حجز بسيط.</li>
-          <li>أهداف ممتاحة بس اللي متحقق منها؛ الأزرار غير المتحقة تفضل معطّلة ومعلّمة.</li>
-          <li>مفيش روابط تخمين. مفيش أسعار قبل ما التفاصيل تتأكد.</li>
+          <li>صفحة مصممة للموبايل فيها المنيو وقسم واضح للطلب أو الحجز.</li>
+          <li>مسار بسيط من اختيار المنتج لحد التواصل على واتساب.</li>
         </ul>
       </div>
     </div>
 
     <h3>مسار الواتساب</h3>
     <div class="path">
-      <span class="step">المنيو</span><span class="arrow">→</span>
-      <span class="step">اختيار طلب أو حجز</span><span class="arrow">→</span>
+      <span class="step">المنيو</span><span class="arrow">←</span>
+      <span class="step">اختيار طلب أو حجز</span><span class="arrow">←</span>
       <span class="step">واتساب</span>
     </div>
-    <p class="small">زر واتساب يظهر بعد التحقق من الرقم والرابط. حاليًا الرابط غير متحقق، فالزر معطّل ومعلّم.</p>
-    <p><span class="placeholder">[WHATSAPP_LINK_PENDING_VERIFICATION]</span> — خانة نائبة حتى تتأكد من الرابط.</p>
-
-    <h3>العينة (Concept sample)</h3>
-    <p>عينة فكرة خاصة تعرض أقسام المنيو والبحث ومكان طلب/حجز. هي دليل تصميم، مش صفحة كافيه رسمية ومش تسليم لأي عميل. كل أزرار الطلب/الحجز/واتساب معطّلة في العينة لحد ما الهدف يتأكد، ومفيش أسعار ومفيش لقطات عميل.</p>
-    <p class="small">ملف العينة موجود منفصلًا في مسار العمل، وليس رابطًا داخل هذه الصفحة لحد ما يُنشر.</p>
+    <p><a class="btn" href="https://wa.me/201113979873" target="_blank" rel="noopener noreferrer">اطلب أو احجز عبر واتساب</a></p>
+    <p class="small">أو اتصل بـ <a href="tel:+201113979873">+20 111 397 9873</a>.</p>
   </div>
 </section>
 
 <section id="why">
   <div class="wrap narrow">
     <p class="eyebrow">Why one person</p>
-    <h2>لمش شخص واحد</h2>
-    <p>الخلفية بيعية وإقفال: إدارة مبيعات، علاقات عملاء VIP، وعمليات مبنية على CRM. نفس التجربة هي اللي بتاخد فكرة الكافيه — منتج، منيو، ومسار واضح للطلب — وتحولها لشيء واضح للعميل.</p>
-    <p class="small">لا وعود نتائج ولا أرقام جديدة هنا. هذا وصف لطريقة العمل، لا وعد.</p>
+    <h2>ليه شخص واحد؟</h2>
+    <p>الخلفية في المبيعات والإقفال وإدارة علاقات عملاء VIP والعمل بأنظمة CRM. نفس الخبرة دي هي اللي بتحول فكرة الكافيه، من المنتج والمنيو لحد مسار الطلب، لتجربة واضحة وسهلة للعميل.</p>
   </div>
 </section>
 
@@ -278,29 +241,15 @@
       </div>
       <div class="contact-card">
         <h3>WhatsApp</h3>
-        <p><span class="placeholder">[WHATSAPP_LINK_PENDING_VERIFICATION]</span> — الرابط غير متحقق بعد.</p>
+        <p><a href="https://wa.me/201113979873" target="_blank" rel="noopener noreferrer">+20 111 397 9873</a></p>
       </div>
     </div>
-
-    <h3>Links audit</h3>
-    <table class="audit">
-      <thead><tr><th scope="col">Link</th><th scope="col">Target</th><th scope="col">Status</th></tr></thead>
-      <tbody>
-        <tr><td>Egypt phone</td><td>tel:+201113979873</td><td class="ok">existing contact link</td></tr>
-        <tr><td>UAE phone</td><td>tel:+971557840115</td><td class="ok">existing contact link</td></tr>
-        <tr><td>Email</td><td>mailto:amgadhassan991@gmail.com</td><td class="ok">existing contact link</td></tr>
-        <tr><td>WhatsApp</td><td>pending verification</td><td class="ph">PLACEHOLDER — no verified URL</td></tr>
-        <tr><td>Concept sample</td><td>separate file, not linked here</td><td class="ph">PLACEHOLDER — no link in this page</td></tr>
-      </tbody>
-    </table>
-    <p class="small" style="margin-top:10px">No placeholder, empty, or <code>#</code> target is presented as a working action. Any future link must be verified before use.</p>
   </div>
 </section>
 
 <footer>
   <div class="inner">
-    <p style="margin:0 0 4px">© 2026 Amgad Hassan. All rights reserved.</p>
-    <p class="small" style="margin:0">صفحة واحدة ثابتة (static) — ملف index.html فقط، بدون CDN أو خطوط خارجية.</p>
+    <p style="margin:0">© 2026 Amgad Hassan. All rights reserved.</p>
   </div>
 </footer>
 
