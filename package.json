@@ -1,15 +1,10 @@
 {
-  "name": "amgad-portfolio",
+  "name": "merged-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio for Amgad Hassan - Real Estate Sales Expert",
+  "description": "Amgad Hassan - Real estate sales in Madinaty and New Cairo, plus digital presence for cafes and restaurants",
+  "private": true,
   "scripts": {
-    "dev": "tailwindcss -i ./input.css -o ./dist/output.css --watch",
-    "build": "tailwindcss -i ./input.css -o ./dist/output.css --minify",
-    "start": "npm run build"
-  },
-  "devDependencies": {
-    "tailwindcss": "^3.3.0",
-    "postcss": "^8.4.24",
-    "autoprefixer": "^10.4.14"
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
   }
 }
